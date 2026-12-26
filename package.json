@@ -1,7 +1,7 @@
 {
   "name": "@dephub/eslint-react",
   "type": "module",
-  "version": "1.0.9",
+  "version": "1.1.0",
   "description": "Opinionated modern ESLint configuration for React projects.",
   "types": "./dist/index.d.ts",
   "main": "./dist/index.js",
@@ -17,7 +17,7 @@
     "clean": "rm -rf dist",
     "prepack": "pnpm check && pnpm build",
     "pack": "pnpm pack",
-    "build": "tsb build --noNoEmit",
+    "build": "tsb build",
     "dev": "vite build -w"
   },
   "keywords": [
@@ -56,14 +56,14 @@
     "access": "public"
   },
   "dependencies": {
-    "@dephub/eslint-ts": "^1.0.9",
+    "@dephub/eslint-ts": "^1.1.0",
     "@types/eslint": "^9.6.1",
     "eslint": "^10.17.0",
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.1.1"
   },
   "devDependencies": {
-    "@dephub/tsb": "^1.0.1",
+    "@dephub/tsb": "^1.0.2",
     "@types/node": "^26.6.12",
     "prettier": "^3.10.3",
     "typescript": "6.0.3"
